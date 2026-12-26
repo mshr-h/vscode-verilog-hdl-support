@@ -13,7 +13,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
       - name: Setup Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: lts/*
       - run: npm ci
@@ -46,7 +46,7 @@ jobs:
           name: extension-vsix
           path: dist-vsix
       - name: Publish to Open VSX Registry
-        uses: HaaLeo/publish-vscode-extension@ca5561daa085dee804bf9f37fe0165785a9b14db # v2.0.0
+        uses: HaaLeo/publish-vscode-extension@f72f8a435f000ee1119a21d8344a492cb3f116e7 # v2.2.0
         with:
           pat: ${{ secrets.OPEN_VSX_TOKEN }}
           extensionFile: dist-vsix/veriloghdl.vsix
@@ -62,7 +62,7 @@ jobs:
           name: extension-vsix
           path: dist-vsix
       - name: Publish to Visual Studio Marketplace
-        uses: HaaLeo/publish-vscode-extension@ca5561daa085dee804bf9f37fe0165785a9b14db # v2.0.0
+        uses: HaaLeo/publish-vscode-extension@f72f8a435f000ee1119a21d8344a492cb3f116e7 # v2.2.0
         with:
           pat: ${{ secrets.VS_MARKETPLACE_TOKEN }}
           extensionFile: dist-vsix/veriloghdl.vsix
